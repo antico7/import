@@ -1234,4 +1234,6 @@
     <string name="account_status_pending_oauth_authorization">In attesa di autorizzazione</string>
     <string name="could_not_process_oauth_redirect">Impossibile elaborare il reindirizzamento OAuth</string>
     <string name="could_not_redirect_to_identity_provider">Impossibile reindirizzare al fornitore d\'identità</string>
+    <string name="pref_google_push">Usa Google push come ripiego</string>
+    <string name="pref_google_push_summary">Sveglia l\'app se un risparmio di batteria aggressivo termina la connessione in secondo piano. Nessun dato dei messaggi viene inviato a Google.</string>
 </resources>
