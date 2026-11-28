@@ -1,13 +1,14 @@
-Quicksy es una derivación del popular cliente de Jabber/XMPP Conversations con detección automática de contactos.
+Quicksy es una variante derivada del popular cliente de Jabber/XMPP Conversations con descubrimiento automático de contactos.
 
-Te registras con tu número de teléfono y Quicksy te sugerirá automáticamente posibles contactos basándose en los números de teléfono de tu agenda.
+Te registras con tu número de teléfono y Quicksy te sugerirá posibles contactos automáticamente —basándose en los números de teléfono de tu agenda—.
 
-Internamente, Quicksy es un cliente de Jabber completo que te permite comunicarte con cualquier usuario en cualquier servidor federado públicamente. Del mismo modo, se puede contactar a los usuarios de Quicksy desde el exterior simplemente añadiendo +numerodetelefono@quicksy.im a tu lista de contactos.
+Por debajo, Quicksy es un cliente Jabber completo que te permite comunicarte con cualquier usuario en cualquier servidor federado público. Del mismo modo, se puede contactar con los usuarios de Quicksy desde fuera simplemente añadiendo +númerodeteléfono@quicksy.im a tu lista de contactos.
 
-Aparte de la sincronización de contactos, la interfaz de usuario es deliberadamente lo más parecida posible a Conversations. Esto permite a los usuarios migrar eventualmente de Quicksy a Conversations sin tener que volver a aprender cómo funciona la aplicación.
+Aparte de la sincronización de contactos, la interfaz de usuario se mantiene deliberadamente lo más parecida posible a la de Conversations. Esto permite que los usuarios puedan migrar en el futuro de Quicksy a Conversations sin tener que volver a aprender cómo funciona la aplicación.
 
-Los contactos sugeridos se componen de otros usuarios de Quicksy y de usuarios habituales de Jabber/XMPP que han introducido su ID de Jabber en el Directorio de Quicksy (https://quicksy.im/#get-listed).
+Los contactos sugeridos consisten en otros usuarios de Quicksy y usuarios habituales de Jabber/XMPP que hayan registrado su Jabber ID en el Directorio de Quicksy (https://quicksy.im/#get-listed).
 
-NOTA: Para introducir (https://quicksy.im/enter/) tu ID de Jabber en el Directorio de Quicksy se requiere el pago de una cuota de registro única.
+NOTA: Para registrar (https://quicksy.im/enter/) tu Jabber ID en el Directorio de
+Quicksy se requiere una tarifa única de inscripción.
 
 Lee la Política de privacidad (https://quicksy.im/#privacy) para más información.
