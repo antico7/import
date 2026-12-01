@@ -1,0 +1,3 @@
+* Lisandus OAuthi tugi (kasutamiseks jäta salasõna tühjaks)
+* Tõuketeavituste vea parandus rakenduse Google Play versioonis
+* Erinevad väiksemad turvaparandused, mis on tuvastatud tehisaru kasutavate kolmandate osapoolet poolt

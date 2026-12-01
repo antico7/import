@@ -1,0 +1,1 @@
+* Parandasime PGP-ga krüptitud jingle'i protokolliga toimiva failiedastuse
