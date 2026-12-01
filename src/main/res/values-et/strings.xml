@@ -1233,4 +1233,6 @@
     <string name="account_status_pending_oauth_authorization">Autentimine on ootel</string>
     <string name="could_not_process_oauth_redirect">OAuth-i edasisuunamise töötlemine ei õnnestunud</string>
     <string name="could_not_redirect_to_identity_provider">Edasisuunamine identiteedipakkuja juurde ei õnnestunud</string>
+    <string name="pref_google_push">Kasuta tagavaravariandina Google\'i tõuketeenust</string>
+    <string name="pref_google_push_summary">Äratab rakenduse, kui tõhus akusäästmise režiim katkestab taustal töötava ühenduse. Google\'ile ei saadeta mingeid andmeid.</string>
 </resources>
