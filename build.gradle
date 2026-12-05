@@ -112,9 +112,9 @@ android {
         minSdk = 23
         versionCode = 42188
         versionName = '2.21.5'
-        applicationId = 'io.github.antico7.mychat'
+        applicationId = 'io.github.antico7.CUBO'
         resValue('string', 'applicationId', applicationId)
-        def appName = "MyChat"
+        def appName = "CUBO"
         resValue('string', 'app_name', appName)
         buildConfigField('String', 'APP_NAME', "\"${appName}\"")
     }
